@@ -1,0 +1,286 @@
+{
+  "schema": {
+    "has_required_columns": true,
+    "missing_columns": [],
+    "extra_columns": [],
+    "column_count": 32
+  },
+  "data_types": {
+    "all_numeric": true,
+    "non_numeric_columns": [],
+    "type_issues": []
+  },
+  "ranges": {
+    "all_in_range": false,
+    "out_of_range": {
+      "school_category": {
+        "count": 341,
+        "min": 11.0,
+        "max": 11.0,
+        "expected_range": [
+          1,
+          10
+        ]
+      },
+      "facility_score": {
+        "count": 283,
+        "min": 101.11111111111111,
+        "max": 390.0,
+        "expected_range": [
+          0,
+          100
+        ]
+      },
+      "facility_readiness": {
+        "count": 283,
+        "min": 10.11111111111111,
+        "max": 39.0,
+        "expected_range": [
+          0,
+          10
+        ]
+      }
+    }
+  },
+  "consistency": {
+    "is_consistent": false,
+    "inconsistencies": [
+      {
+        "type": "enrollment_mismatch",
+        "count": 5549,
+        "description": "total_students_x != total_boys_x + total_girls_x"
+      }
+    ]
+  },
+  "missing_values": {
+    "has_missing": false,
+    "missing_by_column": {},
+    "total_missing": 0
+  },
+  "anomalies": {
+    "has_anomalies": true,
+    "anomalies_by_column": {
+      "school_category": {
+        "count": 367,
+        "percentage": 2.2,
+        "bounds": [
+          -5.0,
+          9.0
+        ]
+      },
+      "school_type": {
+        "count": 432,
+        "percentage": 2.59,
+        "bounds": [
+          3.0,
+          3.0
+        ]
+      },
+      "rural_urban": {
+        "count": 3200,
+        "percentage": 19.15,
+        "bounds": [
+          1.0,
+          1.0
+        ]
+      },
+      "lowclass": {
+        "count": 3336,
+        "percentage": 19.97,
+        "bounds": [
+          1.0,
+          1.0
+        ]
+      },
+      "management": {
+        "count": 46,
+        "percentage": 0.28,
+        "bounds": [
+          0.0,
+          7.0
+        ]
+      },
+      "teacher_count": {
+        "count": 548,
+        "percentage": 3.28,
+        "bounds": [
+          -18.0,
+          24.0
+        ]
+      },
+      "male_teachers": {
+        "count": 500,
+        "percentage": 2.99,
+        "bounds": [
+          -9.0,
+          12.0
+        ]
+      },
+      "female_teachers": {
+        "count": 1186,
+        "percentage": 7.1,
+        "bounds": [
+          -6.0,
+          8.0
+        ]
+      },
+      "transgender_teachers": {
+        "count": 2,
+        "percentage": 0.01,
+        "bounds": [
+          0.0,
+          0.0
+        ]
+      },
+      "regular_teachers": {
+        "count": 599,
+        "percentage": 3.58,
+        "bounds": [
+          -15.0,
+          20.0
+        ]
+      },
+      "contract_teachers": {
+        "count": 1429,
+        "percentage": 8.55,
+        "bounds": [
+          0.0,
+          0.0
+        ]
+      },
+      "part_time_teachers": {
+        "count": 194,
+        "percentage": 1.16,
+        "bounds": [
+          0.0,
+          0.0
+        ]
+      },
+      "trained_teachers": {
+        "count": 569,
+        "percentage": 3.41,
+        "bounds": [
+          -12.0,
+          16.0
+        ]
+      },
+      "total_students_x": {
+        "count": 1018,
+        "percentage": 6.09,
+        "bounds": [
+          -615.0,
+          820.0
+        ]
+      },
+      "total_boys_x": {
+        "count": 906,
+        "percentage": 5.42,
+        "bounds": [
+          -419.0,
+          610.0
+        ]
+      },
+      "total_girls_x": {
+        "count": 922,
+        "percentage": 5.52,
+        "bounds": [
+          -381.0,
+          557.0
+        ]
+      },
+      "total_students_y": {
+        "count": 983,
+        "percentage": 5.88,
+        "bounds": [
+          -474.0,
+          632.0
+        ]
+      },
+      "total_boys_y": {
+        "count": 900,
+        "percentage": 5.39,
+        "bounds": [
+          -320.0,
+          464.0
+        ]
+      },
+      "total_girls_y": {
+        "count": 877,
+        "percentage": 5.25,
+        "bounds": [
+          -293.0,
+          428.0
+        ]
+      },
+      "enrolment_change": {
+        "count": 1536,
+        "percentage": 9.19,
+        "bounds": [
+          -140.0,
+          105.0
+        ]
+      },
+      "teacher_shortage": {
+        "count": 1518,
+        "percentage": 9.08,
+        "bounds": [
+          0.0,
+          0.0
+        ]
+      },
+      "teacher_gap_rate": {
+        "count": 1518,
+        "percentage": 9.08,
+        "bounds": [
+          0.0,
+          0.0
+        ]
+      },
+      "facility_score": {
+        "count": 627,
+        "percentage": 3.75,
+        "bounds": [
+          -26.66666666666666,
+          74.44444444444444
+        ]
+      },
+      "facility_readiness": {
+        "count": 627,
+        "percentage": 3.75,
+        "bounds": [
+          -2.666666666666666,
+          7.444444444444445
+        ]
+      },
+      "safety_score": {
+        "count": 4739,
+        "percentage": 28.36,
+        "bounds": [
+          12.0,
+          12.0
+        ]
+      },
+      "safety_index": {
+        "count": 4739,
+        "percentage": 28.36,
+        "bounds": [
+          1.2,
+          1.2
+        ]
+      }
+    }
+  },
+  "summary": {
+    "total_rows": 16709,
+    "total_columns": 32,
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Column 'school_category' has 341 values outside expected range [1, 10]",
+      "Column 'facility_score' has 283 values outside expected range [0, 100]",
+      "Column 'facility_readiness' has 283 values outside expected range [0, 10]",
+      "5549 rows have enrollment totals that don't match boys + girls"
+    ],
+    "quality_score": 92.0
+  }
+}

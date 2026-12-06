@@ -1,0 +1,84 @@
+================================================================================
+SHIKSHAPULSE ATTRITION PREDICTION MODEL - EVALUATION REPORT
+================================================================================
+
+1. MODEL INFORMATION
+--------------------------------------------------------------------------------
+Model Type: Random Forest Classifier
+Training Samples: 13,367
+Test Samples: 3,342
+Number of Features: 28
+
+2. PERFORMANCE METRICS
+--------------------------------------------------------------------------------
+Accuracy:  0.9997 (99.97%)
+Precision: 0.9997 (99.97%)
+Recall:    1.0000 (100.00%)
+F1-Score:  0.9998
+ROC-AUC:   1.0000
+
+3. CONFUSION MATRIX
+--------------------------------------------------------------------------------
+True Negatives:  147
+False Positives: 1
+False Negatives: 0
+True Positives:  3,194
+
+4. CLASSIFICATION REPORT
+--------------------------------------------------------------------------------
+
+Class 0:
+  Precision: 1.0000
+  Recall:    0.9932
+  F1-Score:  0.9966
+  Support:   148.0
+
+Class 1:
+  Precision: 0.9997
+  Recall:    1.0000
+  F1-Score:  0.9998
+  Support:   3194.0
+
+Class macro avg:
+  Precision: 0.9998
+  Recall:    0.9966
+  F1-Score:  0.9982
+  Support:   3342.0
+
+Class weighted avg:
+  Precision: 0.9997
+  Recall:    0.9997
+  F1-Score:  0.9997
+  Support:   3342.0
+
+5. TOP 10 MOST IMPORTANT FEATURES
+--------------------------------------------------------------------------------
+facility_readiness             0.282863
+facility_score                 0.238686
+total_students_y               0.075818
+total_girls_y                  0.056907
+total_students_x               0.056316
+teacher_count                  0.053731
+regular_teachers               0.035004
+enrolment_change               0.032677
+total_boys_y                   0.027109
+enrolment_growth_rate          0.022724
+
+6. MODEL INSIGHTS
+--------------------------------------------------------------------------------
+• The model achieves 99.97% accuracy on the test set.
+• ROC-AUC score of 1.0000 indicates excellent discrimination ability.
+• The model correctly identifies 100.00% of at-risk schools (recall).
+• Precision of 99.97% means the model is highly reliable when predicting attrition risk.
+• Top predictive features: facility_readiness, facility_score, total_students_y
+
+7. RECOMMENDATIONS
+--------------------------------------------------------------------------------
+• Monitor schools flagged as high-risk for early intervention.
+• Focus resources on top predictive factors to reduce attrition.
+• Regular model retraining with updated data is recommended.
+• Consider feature engineering for continuous improvement.
+
+================================================================================
+Report generated: 2026-08-16 21:55:19
+================================================================================
